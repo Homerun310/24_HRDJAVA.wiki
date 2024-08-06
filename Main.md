@@ -5,4 +5,4 @@ https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
 
 * 2. [첫번째 예제](https://github.com/userhomerun/24_HRDJAVA/blob/main/day01.java)
 
-
+* 3. [나이 예제](https://school.programmers.co.kr/learn/courses/30/lessons/250131)
