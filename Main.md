@@ -7,3 +7,11 @@
 * 3. [나이 예제](https://school.programmers.co.kr/learn/courses/30/lessons/250131)
 
 * 4. [자바강의교안](https://github.com/heegyun/24_HRD_JAVA/tree/main)
+
+* 변수란?
+정수형 상수형 문자형 논리형 문자열형
+
+* 참조자료형: 모든클래스형. 인터페이스
+* 형식: 클래스이름 변수형= new 클래스이름();
+* 예) Scanner scan = new Scanner(System.in);
+
