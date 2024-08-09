@@ -15,7 +15,7 @@
 * 형식: 클래스이름 변수형= new 클래스이름();
 * 예) Scanner scan = new Scanner(System.in);
 
-*ArrayList<클래스> 배열이름=new ArrayList<클래스>();
+* ArrayList<클래스> 배열이름=new ArrayList<클래스>();
  배열이름.add(객체);
  배열이름.add(객체); 
  ~~
