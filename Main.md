@@ -101,13 +101,12 @@ ex) public 타입 getFeildName() {return feildName; }   public void setFeildName
 * 부모타입객체 --> 자식타입 (강제타입 변환)
 
 # 자바day5
-* 인터페이스 implements 클래스 // 인터페이스 extends 인터페이스// 클래스 extends 클래스
-* 중첩클래스
-* 클래스 내부에 선언한 클래스
+* 클래스 implements 인터페이스 // 인터페이스 extends 인터페이스// 클래스 extends 클래스
+* 중첩클래스: 클래스 내부에 선언한 클래스
 * 멤버클래스: 클래스의 멤버로서 선언되는 중첩클래스
 * 로컬클래스: 메소드 내부에서 선언되는 중첩클래스
 
-* 멤버클래스 에시
+##멤버클래스 에시
 * class A {  class B {...} }  A객체를 생성해야만 B객체를 생성할 수 있음
 * class A {  static class B {...} } A객체를 생성하지 않아도 B 객체를 생성할 수 있음
 
