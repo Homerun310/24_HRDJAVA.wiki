@@ -102,6 +102,30 @@ ex) public 타입 getFeildName() {return feildName; }   public void setFeildName
 
 # 자바day5
 * 인터페이스 implements 클래스 // 인터페이스 extends 인터페이스// 클래스 extends 클래스
+* 중첩클래스
+* 클래스 내부에 선언한 클래스
+* 멤버클래스: 클래스의 멤버로서 선언되는 중첩클래스
+* 로컬클래스: 메소드 내부에서 선언되는 중첩클래스
+
+* 멤버클래스 에시
+* class A {  class B {...} }  A객체를 생성해야만 B객체를 생성할 수 있음
+* class A {  static class B {...} } A객체를 생성하지 않아도 B 객체를 생성할 수 있음
+
+* 로컬클래스 예시
+* class A { void method() {  class B {...}  }  }  method가 실행될 동안에만 B객체를 생성할 수 있음
+
+* 중첩인터페이스:  해당 클래스와 긴밀한 관계를 맺는 구현 객체를 만들기 위해 클래스의 멤버로 선언된 인터페이스
+* class A { public static interface B { //상수 필드, //추상메소드 //정적메소드 //디폴트메소드 } }
+
+* 익명 객체
+* 이름이 없는 객체. 명시적으로 클래스를 선언하지 않기 때문에 쉽게 객체를 생성할 수 있음
+* 필드값, 로컬변수값, 매개변수값으로 주로 사용
+
+*익명 자식 객체: 부모 클래스를 상속받아 생성되는 객체
+* new 부모생성자(매개값,...) { //필드 //메소드  }
+
+*익명 구현 객체: 인터페이스를 구현해서 생성되는 객체/ 인터페이스 타입의 필드. 로컬변수. 매개변수의 값으로 대입할 수 있음
+* new 인터페이스() { //필드 //메소드  } 
 
 
 
@@ -110,3 +134,5 @@ ex) public 타입 getFeildName() {return feildName; }   public void setFeildName
 
 
 
+
+> 1. 
