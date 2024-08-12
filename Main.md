@@ -13,12 +13,12 @@
 
 ##자바day2
 
-if문: if(조건식1){조건1이 true일 때 실행문}else if(조건식2){조건2이 true일 때 실행문}
-for문: for(i=초기화; 조건식; 증감식){실행문}
-while문: while(조건식){조건식이 true일 경우 실행문
-do while문: do{실행문} while(조건식);
-break: 반복문인 for문, while문, do-while문을 실행중지 하거나 조건문인 switch문을 종료할 때 사용
-continue: for문과 while문 do-while문에서만 사용/ 블록내부에서 continue 문이 실행되면 for문의 증감식 또는 while문의 조건식으로 바로 이동
+* if문: if(조건식1){조건1이 true일 때 실행문}else if(조건식2){조건2이 true일 때 실행문}
+* for문: for(i=초기화; 조건식; 증감식){실행문}
+* while문: while(조건식){조건식이 true일 경우 실행문
+* do while문: do{실행문} while(조건식);
+* break: 반복문인 for문, while문, do-while문을 실행중지 하거나 조건문인 switch문을 종료할 때 사용
+* continue: for문과 while문 do-while문에서만 사용/ 블록내부에서 continue 문이 실행되면 for문의 증감식 또는 while문의 조건식으로 바로 이동
 
 
 
@@ -29,10 +29,10 @@ continue: for문과 while문 do-while문에서만 사용/ 블록내부에서 con
 * 값 목록으로 배열생성
 타입[] 변수 = {값0, 값1, 값2 .... }
 
-new 연산자로 배열 생성
+* ````new 연산자로 배열 생성
 타입[] 변수= new 타입[길이]
 
-다차원 배열
+* 다차원 배열
 타입[][] 변수 = new 타입[1차원수][2차원수]
 
 문자열 길이=> 배열변수.length() 메소드 사용
@@ -41,7 +41,7 @@ new 연산자로 배열 생성
 for(클래스or타입 변수: 배열){ 반복문 실행 }
 
 * Enum 타입
-요일, 계절처럼 한정된 값을갖는 타입
+요일, 계절처럼 한정된 값을갖는 타입``
 먼저 열거 타입 이름으로 소스파일 생성후 한정된 값으로 코드 정의
 열거타입 이름은 첫문자를 대문자로 하고 캐멀 스타일로 지어줌
 ex) public enum Week{ MONDAY, TUESDAY, WEDNESDAY, .... } 
