@@ -11,7 +11,7 @@
 * 변수란?
 정수형 상수형 문자형 논리형 문자열형
 
-#자바day2
+# 자바day2
 
 * if문: if(조건식1){조건1이 true일 때 실행문}else if(조건식2){조건2이 true일 때 실행문}
 * for문: for(i=초기화; 조건식; 증감식){실행문}
@@ -22,7 +22,7 @@
 
 
 
-#자바day3
+# 자바day3
 
 * 참조자료형: 모든클래스형. 인터페이스
 * 배열생성
@@ -78,7 +78,7 @@ ex) public class 클래스명 { static 타입 필드=초기값;   static 리턴�
 * static final 타입 상수=초기값 => 상수 선언
 
 
-#자바day4
+# 자바day4
 
 * ArrayList<클래스> 배열이름=new ArrayList<클래스>();
 * 배열이름.add(객체);
@@ -99,7 +99,7 @@ ex) public 타입 getFeildName() {return feildName; }   public void setFeildName
 * 자식타입 변수=(자식타입) 부모타입객체;
 * 부모타입객체 --> 자식타입 (강제타입 변환)
 
-#자바day5
+# 자바day5
 * 인터페이스 implements 클래스 // 인터페이스 extends 인터페이스// 클래스 extends 클래스
 
 
