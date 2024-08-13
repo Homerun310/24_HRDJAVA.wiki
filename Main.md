@@ -143,3 +143,7 @@ ex) public 타입 getFeildName() {return feildName; }   public void setFeildName
 * Ex) InputStream, OutputStream, Reader, Writer
 * OutputStream: 바이트 출력 스트림의 최상위 클래스로 추상 클래스/ 모든 바이트 출력 스트림 클래스는 이 OutputStream 클래스를 상속받아서 만들어짐
 
+##보조스트림
+* InputStream을 Reader로 변환
+* InputStream is = new FileInputStream("..");
+* Reader reader = new InputStreamReader(is);
