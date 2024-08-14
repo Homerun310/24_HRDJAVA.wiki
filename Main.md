@@ -138,7 +138,29 @@ ex) public 타입 getFeildName() {return feildName; }   public void setFeildName
 * throws Ex) 리턴타입 메소드명(매개변수, ...) throws 예외클래스1, 예외클래스2,....{ }
  
 ##데이터 입출력
-* 프로그램을 기준으로 데이터가 들어오면 입력스트림, 데이터가 나가면 출력스트림
+1) 스트림이란?
+* Data source(file, keyboard, 원격컴퓨터): 데이의 근원
+* Data Destination(파일, 모니터, 프린터, 메모리): 데이터가 최종적으로 도착하는 곳
+* 데이터소스>------>프로그램>------>데이터 목적지
+* Stream 클래스의 InputStream 클래스 변수==>in  PrintStream 클래스변수==>out
+
+* 스트림의 특징: Fifo 구조, 단방향, 
+
+* 스트림의 구분
+* 스트림에서 다루는 데이터가 무엇이냐에 따른 구분
+
+* 바이트기반 스트림( 1바이트 단위로 데이터가 이동-->XXXOutputSTream/InputStream
+* 캐릭터기반 스트림(2바이트 단위로 데이터가 이동-->XXXWrite/Reader
+
+* 스트링안에 들어온 데이터를 그대로 내보내느냐 아님 가공절차를 거친 뒤 내보내느냐
+* Node Stream: 노드 스트림만이 데이터 소스에 직접 연결이 가능하다. 달걀 그대로 내보내는 스트림이라면
+* Filter Stream: 필터 스트림은 그 달걀을 가공해서 (맥반석, 후라이, 찜) 필터스트림은 데이터 소스에 직접연결은불가능하고 데이터 소스에 직접연결하는 노드스트림을 가공하는 역할을 하는 스트림이다. 따라서 노드스트림과 연결해서 사용해야함
+
+* 객체를 네트워크를 통해 전송하거나 파일로 저장하고자 할 때-->ObjectOutputStream/ObjectInputStream
+* 이 때 저장될 객체는 반드시 java.io.Serializable을 구현하고 있어야한다
+
+* DataInput/DataOutput: 자료형대로 데이터를 만들고 보냄
+* 프로그램을 기준으로 데이터가 들어오면 입력 스트림, 데이터가 나가면 출력 스트림
 * 입출력과 관련된 라이브러리를 java.io 패키지에서 제공 
 * Ex) InputStream, OutputStream, Reader, Writer
 * OutputStream: 바이트 출력 스트림의 최상위 클래스로 추상 클래스/ 모든 바이트 출력 스트림 클래스는 이 OutputStream 클래스를 상속받아서 만들어짐
