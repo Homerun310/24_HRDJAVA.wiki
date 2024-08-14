@@ -150,7 +150,7 @@ ex) public 타입 getFeildName() {return feildName; }   public void setFeildName
 * 스트림에서 다루는 데이터가 무엇이냐에 따른 구분
 
 * 바이트기반 스트림( 1바이트 단위로 데이터가 이동-->XXXOutputSTream/InputStream
-* 캐릭터기반 스트림(2바이트 단위로 데이터가 이동-->XXXWrite/Reader
+* 캐릭터기반 스트림( 2바이트 단위로 데이터가 이동-->XXXWrite/Reader
 
 * 스트링안에 들어온 데이터를 그대로 내보내느냐 아님 가공절차를 거친 뒤 내보내느냐
 * Node Stream: 노드 스트림만이 데이터 소스에 직접 연결이 가능하다. 달걀 그대로 내보내는 스트림이라면
@@ -160,6 +160,8 @@ ex) public 타입 getFeildName() {return feildName; }   public void setFeildName
 * 이 때 저장될 객체는 반드시 java.io.Serializable을 구현하고 있어야한다
 
 * DataInput/DataOutput: 자료형대로 데이터를 만들고 보냄
+BufferedInputStream 클래스는 FilterInputStream으 상속받은
+
 * 프로그램을 기준으로 데이터가 들어오면 입력 스트림, 데이터가 나가면 출력 스트림
 * 입출력과 관련된 라이브러리를 java.io 패키지에서 제공 
 * Ex) InputStream, OutputStream, Reader, Writer
