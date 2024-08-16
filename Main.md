@@ -171,3 +171,34 @@ BufferedInputStream 클래스는 FilterInputStream으 상속받은
 * InputStream을 Reader로 변환
 * InputStream is = new FileInputStream("..");
 * Reader reader = new InputStreamReader(is);
+
+# 자바day7
+##TCP 네트워킹
+TCP 서버 프로그램을 개발하려면 우선 ServerSocket 객체를 생성, 기본생성자로 객체를 생성하고 port바인딩을 위해 bind() 메소드를 호출해도 ServerSocket생성
+ServerScocket serverSocket = new ServerSocket();
+serverSocket.bind(new InetSocketAddress(5001);
+ServerScoket이 생성되면 연결요청을 수락을 위해 accept() 메소드를 실행
+accept()는 클라이언트가 연결요청하기전까지 블로킹(실행멈춘상태)클라이언트의 연결요청이 들어오면 블로킹이 해제되고 통신용 Socket을 리턴
+리턴된 Socket을 통해 연결된 클라이언트의 IP주소과 Port번호를 얻으려면 getRemoteSocektAddress() 메소드를 호출해서 InetSocketAddress를 얻은 다음 getHostName()과 getPort() 메소드를 호출
+
+ServerSocket의 close() 메소드를 호출해서 Port 번호를 인바인딩해야 서버 종료
+
+##TCP 클라이언트
+클라이언트가 서버에 연결 요청을 하려면 Socket 객체를 생성할 때 생성자 매개값으로 서버 IP 주소과 Port번호를 제공
+
+로컬 컴퓨터에서 실행하는 서버로 연결요청을 할 경우에는 IP주소 대신 localhost 사용 가능
+Socket socket = new Socket("IP", 50001);
+
+Socket socket = new Socket(new InetSocketAddress("domainname ", 50001);
+기본생성자로 Socket을 생성한 후 connect()메소드로 연결 요청 가능
+socket = new Socket();
+socket.connect(new InetSocketAddress("domanename ", 50001);
+
+
+
+
+
+
+
+
+# 자바day8
