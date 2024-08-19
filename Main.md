@@ -195,10 +195,9 @@ T* CP 서버 프로그램을 개발하려면 우선 ServerSocket 객체를 생�
 * socket.connect(new InetSocketAddress("domanename ", 50001);
 
 
-
-
-
-
-
-
 # 자바day8
+tcp 서버<>클라이언트 대화
+
+# 자바day09
+##DataBase
+
