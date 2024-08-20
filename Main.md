@@ -196,8 +196,15 @@ T* CP 서버 프로그램을 개발하려면 우선 ServerSocket 객체를 생�
 
 
 # 자바day8
-tcp 서버<>클라이언트 대화
+## tcp 서버<>클라이언트 대화
 
 # 자바day09
-##DataBase
+## DataBase 설정
+
+# 자바day10
+* borads 테이블로 게시판 만들기=>이것이 자바다 2권 p950~
+* create, read, update, delere, clear, exit 메소드를 만들어 구현한다.
+* boards 테이블의 한 개의 행(게시물)을 저장할 Board 클래스를 작성한다 컬럼 개수와 타입에 맞게 필드를 선언하고 Getter, Setter, toString() 메소드를 자동 생성시킨다.
+* order by 수 desc => 내림차순 정렬
+
 
