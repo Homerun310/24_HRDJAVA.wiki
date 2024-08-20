@@ -196,10 +196,10 @@ T* CP 서버 프로그램을 개발하려면 우선 ServerSocket 객체를 생�
 
 
 # 자바day8
-## tcp 서버<>클라이언트 대화
+### tcp 서버<>클라이언트 대화
 
 # 자바day09
-## DataBase 설정
+### DataBase 설정
 
 # 자바day10
 * borads 테이블로 게시판 만들기=>이것이 자바다 2권 p950~
