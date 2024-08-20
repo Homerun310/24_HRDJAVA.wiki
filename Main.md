@@ -10,7 +10,7 @@
 * 4. [자바강의교안](https://github.com/heegyun/24_HRD_JAVA/tree/main)
 
 * 변수란?
-정수형 상수형 문자형 논리형 문자열형
+* 정수형 상수형 문자형 논리형 문자열형
 
 # 자바day2
 
@@ -28,53 +28,49 @@
 * 참조자료형: 모든클래스형. 인터페이스
 * 배열생성
 * 값 목록으로 배열생성
-타입[] 변수 = {값0, 값1, 값2 .... }
+* 타입[] 변수 = {값0, 값1, 값2 .... }
 
 * ````new 연산자로 배열 생성
-타입[] 변수= new 타입[길이]
+* 타입[] 변수= new 타입[길이]
 
 * 다차원 배열=> ``타입[][] 변수 = new 타입[1차원수][2차원수]
 
-문자열 길이=> 배열변수.length() 메소드 사용
+* 문자열 길이=> 배열변수.length() 메소드 사용
 
-*배열 for문
+*배열 for문=>
 for(클래스or타입 변수: 배열){ 반복문 실행 }
 
 * Enum 타입: 
-요일, 계절처럼 한정된 값을갖는 타입/ 먼저 열거 타입 이름으로 소스파일 생성후 한정된 값으로 코드 정의/ 열거타입 이름은 첫문자를 대문자로 하고 캐멀 스타일로 지어줌
-ex) public enum Week{ MONDAY, TUESDAY, WEDNESDAY, .... } 
-* 클래스=> 객체를 생성하고 객체가 가져야할 데이터 필드가 무엇이고 객체의 동작은 무엇인지를 정의
-*클래스 선언은 소스 파일명과 동일하게 작성
-ex) public class 클래스명{ }
-*클래스 변수
-클래스로부터 객체를 생성하려면 객체 생성 연산자인 new가 필요, new 연산자는 객체를 생성시키고 객체의 주소를 리턴
-* ex) 클래스 변수형= new 클래스();
-* 예) Scanner scan = new Scanner(System.in);
+* 요일, 계절처럼 한정된 값을갖는 타입/ 먼저 열거 타입 이름으로 소스파일 생성후 한정된 값으로 코드 정의/ 열거타입 이름은 첫문자를 대문자로 하고 캐멀 스타일로 지어줌
+* ex) public enum Week{ MONDAY, TUESDAY, WEDNESDAY, .... } 
+* * 클래스=> 객체를 생성하고 객체가 가져야할 데이터 필드가 무엇이고 객체의 동작은 무엇인지를 정의
+* *클래스 선언은 소스 파일명과 동일하게 작성
+* ex) public class 클래스명{ }
+* *클래스 변수
+* 클래스로부터 객체를 생성하려면 객체 생성 연산자인 new가 필요, new 연산자는 객체를 생성시키고 객체의 주소를 리턴
+* * ex) 클래스 변수형= new 클래스();
+* * 예) Scanner scan = new Scanner(System.in);
 
-* 생성자 오버로딩=>
-매개변수를 달리하는 생성자를 여러개 선언하는 것
-ex) public class Car{ Car(){...}    Car(String model){...}    Car(String model, String color){...}  }
-생성자가 오버로딩되어 있을 경우 new 연산자로 생성자를 호출할 때 제공되는 매개값의 타입과 수에 따라 실행될 생성자가 결정
+* 생성자 오버로딩=> 매개변수를 달리하는 생성자를 여러개 선언하는 것
+* ex) public class Car{ Car(){...}    Car(String model){...}    Car(String model, String color){...}  }
+* 생성자가 오버로딩되어 있을 경우 new 연산자로 생성자를 호출할 때 제공되는 매개값의 타입과 수에 따라 실행될 생성자가 결정
 
-*메소드 선언=>
-객체의 동작을 실행 블록으로 정의하는것
+*메소드 선언=> 객체의 동작을 실행 블록으로 정의하는것
 * 형식: 리턴타입 메소드명 (매개변수, ...) { 실행블록 }
 
-*메소드 호출
-클래스로부터 객체가생성된 후에 메소드는 생성자와 다른 메소드 내부에서 호출될 수 있고, 객체 외부에서도 호출될 수 있음
-외부 객체에서는 참조 변수와 도트(.)연산자로 호출
+### 메소드 호출
+* 클래스로부터 객체가생성된 후에 메소드는 생성자와 다른 메소드 내부에서 호출될 수 있고, 객체 외부에서도 호출될 수 있음
+* 외부 객체에서는 참조 변수와 도트(.)연산자로 호출
 
-*return문=>
-메소드의 실행을 강제 종료하고 호출한 곳으로 돌아간다는 의미
-메소드 선언에 리턴 타입이 있을  경우 return문 뒤에 리턴값을 추가로 지정해야 함
+*return문=> 메소드의 실행을 강제 종료하고 호출한 곳으로 돌아간다는 의미
+* 메소드 선언에 리턴 타입이 있을  경우 return문 뒤에 리턴값을 추가로 지정해야 함
 
 
-*메소드 오버로딩=>
-메소드 이름은 같되 매개변수의 타입, 개수, 순서가 다른 메소드를 여러개 선언하는것
+*메소드 오버로딩=> 메소드 이름은 같되 매개변수의 타입, 개수, 순서가 다른 메소드를 여러개 선언하는것
 
 *정적멤버: 메소드 영역의 클래스에 고정적으로 위치하는 멤버
-static 키워드를 추가해 정적 필드와 정적 메소드로 선언
-ex) public class 클래스명 { static 타입 필드=초기값;   static 리턴타입 메소드(매개변수){ }  }
+* static 키워드를 추가해 정적 필드와 정적 메소드로 선언
+* ex) public class 클래스명 { static 타입 필드=초기값;   static 리턴타입 메소드(매개변수){ }  }
 
 * static final 타입 상수=초기값 => 상수 선언
 
@@ -85,12 +81,12 @@ ex) public class 클래스명 { static 타입 필드=초기값;   static 리턴�
 * 배열이름.add(객체);
  
 * Setter
-데이터를 검증해서 유효한 값만 필드에 저장하는 메소드
+* 데이터를 검증해서 유효한 값만 필드에 저장하는 메소드
  
 * Getter
-필드값이 객체 외부에서 사용하기에 부적절한 경우 적절한 값으로 변환해서 리턴할 수 있는 메소드
+* 필드값이 객체 외부에서 사용하기에 부적절한 경우 적절한 값으로 변환해서 리턴할 수 있는 메소드
 
-ex) public 타입 getFeildName() {return feildName; }   public void setFeildName(타입 feildName){ this.feildName = feildName; } 
+* ex) public 타입 getFeildName() {return feildName; }   public void setFeildName(타입 feildName){ this.feildName = feildName; } 
 
 
 * if(변수 instance of 클래스){
@@ -106,24 +102,24 @@ ex) public 타입 getFeildName() {return feildName; }   public void setFeildName
 * 멤버클래스: 클래스의 멤버로서 선언되는 중첩클래스
 * 로컬클래스: 메소드 내부에서 선언되는 중첩클래스
 
-##멤버클래스 에시
+### 멤버클래스 에시
 * class A {  class B {...} }  A객체를 생성해야만 B객체를 생성할 수 있음
 * class A {  static class B {...} } A객체를 생성하지 않아도 B 객체를 생성할 수 있음
 
-##로컬클래스 예시
+### 로컬클래스 예시
 * class A { void method() {  class B {...}  }  }  method가 실행될 동안에만 B객체를 생성할 수 있음
 
 * 중첩인터페이스:  해당 클래스와 긴밀한 관계를 맺는 구현 객체를 만들기 위해 클래스의 멤버로 선언된 인터페이스
 * class A { public static interface B { //상수 필드, //추상메소드 //정적메소드 //디폴트메소드 } }
 
-##익명 객체
+### 익명 객체
 * 이름이 없는 객체. 명시적으로 클래스를 선언하지 않기 때문에 쉽게 객체를 생성할 수 있음
 * 필드값, 로컬변수값, 매개변수값으로 주로 사용
 
-##익명 자식 객체: 부모 클래스를 상속받아 생성되는 객체
+### 익명 자식 객체: 부모 클래스를 상속받아 생성되는 객체
 * new 부모생성자(매개값,...) { //필드 //메소드  }
 
-*익명 구현 객체: 인터페이스를 구현해서 생성되는 객체/ 인터페이스 타입의 필드. 로컬변수. 매개변수의 값으로 대입할 수 있음
+* 익명 구현 객체: 인터페이스를 구현해서 생성되는 객체/ 인터페이스 타입의 필드. 로컬변수. 매개변수의 값으로 대입할 수 있음
 * new 인터페이스() { //필드 //메소드  } 
 
 # 자바day6
@@ -137,7 +133,7 @@ ex) public 타입 getFeildName() {return feildName; }   public void setFeildName
 * throws는 메소드 선언부 끝에 작성. 떠넘길 예외 클래스를 쉼표로 구분해서 나열
 * throws Ex) 리턴타입 메소드명(매개변수, ...) throws 예외클래스1, 예외클래스2,....{ }
  
-##데이터 입출력
+### 데이터 입출력
 1) 스트림이란?
 * Data source(file, keyboard, 원격컴퓨터): 데이의 근원
 * Data Destination(파일, 모니터, 프린터, 메모리): 데이터가 최종적으로 도착하는 곳
@@ -167,13 +163,13 @@ BufferedInputStream 클래스는 FilterInputStream으 상속받은
 * Ex) InputStream, OutputStream, Reader, Writer
 * OutputStream: 바이트 출력 스트림의 최상위 클래스로 추상 클래스/ 모든 바이트 출력 스트림 클래스는 이 OutputStream 클래스를 상속받아서 만들어짐
 
-##보조스트림
+### 보조스트림
 * InputStream을 Reader로 변환
 * InputStream is = new FileInputStream("..");
 * Reader reader = new InputStreamReader(is);
 
 # 자바day7
-##TCP 네트워킹
+### TCP 네트워킹
 T* CP 서버 프로그램을 개발하려면 우선 ServerSocket 객체를 생성, 기본생성자로 객체를 생성하고 port바인딩을 위해 bind() 메소드를 호출해도 ServerSocket생성
 * ServerScocket serverSocket = new ServerSocket();
 * serverSocket.bind(new InetSocketAddress(5001);
@@ -183,7 +179,7 @@ T* CP 서버 프로그램을 개발하려면 우선 ServerSocket 객체를 생�
 
 * ServerSocket의 close() 메소드를 호출해서 Port 번호를 인바인딩해야 서버 종료
 
-##TCP 클라이언트
+### TCP 클라이언트
 * 클라이언트가 서버에 연결 요청을 하려면 Socket 객체를 생성할 때 생성자 매개값으로 서버 IP 주소과 Port번호를 제공
 
 * 로컬 컴퓨터에서 실행하는 서버로 연결요청을 할 경우에는 IP주소 대신 localhost 사용 가능
