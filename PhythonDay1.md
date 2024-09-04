@@ -1,0 +1,65 @@
+인터프리터 언어
+
+swift/cotlin=> 'smalltalk'으로 만들어짐
+
+o.o.p(object oriented programming)=> 객체 지향 프로그래밍
+c언어에서는 오버로딩이 되지 않음
+최신언어: go / Rust / 
+
+data /
+free store / 
+stack / 
+code /
+
+stcak => 임시 저장소
+자바는 모든파일이 클래스 안에 있어야 함
+
+함수 : 클래스에 종속적이지 않은 
+메소드: 클래스에 종속적임(this 키워드)
+this 키워드로 클래스의 주소를 알아야함
+
+자바는 메소드(함수가 아님) python은 '함수'지향적 언어
+
+python: 병렬화 프로그램 
+
+print( * )
+* => argument : 타입을 지정 안하고 넣는
+parameter : 타입을 지정해주고 넣는
+
+a = 1
+오른쪽 1이 먼저 실행되고 올라가서 a에 int 타입을 줌, 실행을 해봐야 아는( dynamic programming )
+
+expression 
+
+keyword(=예약어)
+
+int value Of A =1 / value_of_a=1 => camel case / snake case
+
+python 주석 -> #
+
+" " => 주소를 전달해주는 연산자
+
+(.venv): 가상 화면 
+
+= : assignment opperator
+
+a = 'blue' * 5 => 문자열을 5번 반복해라
+
+old c style => 문자열에 null 문자가 포함되어있는지 여부 판단 스타일
+
+input()은 외부로 들어오는 값은 아스키코드값으로 받아들임
+
+print(a, b, c, sep='-') >> a-b-c
+csv => comma seperate value
+tsv => tab seperate value
+
+null을 설정하고 null을 체크해주는 옵션이 필요한 이유 =>
+네트워크 통신에서 데이터가 안들어올 수 있기 때문에
+ ? (elvis 연산자) ,  walrus 연산자
+
+condition(조건문)
+if 조건:
+TAB실행문
+
+
+
