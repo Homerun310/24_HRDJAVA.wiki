@@ -116,8 +116,8 @@ x ,y ,z = 10 ,20 ,30 =>(    )가 없는 튜플
 
 key 값의 기본형은 string
 
-#python의 함수 
-#def#
+python의 함수 
+def
 소비형 함수 => void show(int x){......} == 리턴값이 없는
 ex) print() 함수
 
