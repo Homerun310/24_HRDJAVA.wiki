@@ -4,6 +4,7 @@ swift/cotlin=> 'smalltalk'으로 만들어짐
 
 o.o.p(object oriented programming)=> 객체 지향 프로그래밍
 c언어에서는 오버로딩이 되지 않음
+Python => o.o.p, functional programming, dynamic programming 의 특성을 다 가지고 있다
 최신언어: go / Rust / 
 
 data /
@@ -93,8 +94,18 @@ linkedlist
 포인터=>indirectly
 [...]각 데이터들의 주소가 담겨있음(포인터 접근)
 
+for 변수 in(연산자) range(반복 횟수의 범위)
+for문이 while문보다 속도가 빠르다
+for문은 배열과 잘 쓰임
 
-
-
+초기화시 => score:list = list()
+** append => 데이터를 뒤에 붙인다
+score[90, 80, .. ]
+* 실제로 90이라는 데이터가 들어가 있는 것이 아니라 90이 담긴 데이터의 포인터 주소가 들어가 있는것
+리스트-> 데이터를 저장할 때 변수를 여러개 만들지 않고도 여러개를 저장
+set => 쓰다, 집어넣다, 세팅하다 get=> 가져오다
+원본수정 => side effect
+ 
+flowers= ['할미꽃', '무궁화', '장미', 'Iris', ] #리스트 마지막에 콤마(,)를 써도됨Traiding comma
 
 
