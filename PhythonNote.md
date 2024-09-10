@@ -123,7 +123,25 @@ ex) print() 함수
 
 생성형 함수, 함수형 함수
 
+python virtual machine
 
+코드를 짜면 코드공간 -> 스택or힙 -> 전역공간(data memory)
+Free Store
 
+함수 내부 =>로컬변수
+inline 함수
+
+Local 변수(지역변수) (auto) int value = 10; (static) int value = 20;
+
+전역변수와 지역변수 명이 같아도 함수 안에서는 전역변수에 접근하는것이 아니라 
+함수 그 메모리에 있는 더 가까운 지역변수에 접근함
+
+file =  open(file='sample.txt', encoding='UTF-8', mode='w')    open(..) -> 주소
+하드디스크에 스트림과 포인터를 만들고 저장한다
+file.close => 메모리 누수 방지
+
+인스턴스 변수 & 로컬변수 차이
+인스턴스변수: 순서성없음, private, public 등등 접근지정자 가능 , this.으로 포인터 접근가능  
+로컬변수: 순서성있음 
 
 
