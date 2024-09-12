@@ -160,3 +160,14 @@ _ _ㅇ_ _  => 특수 기능
 def__init__(self, name) ==> name = 로컬변수
 self.name = name  ==> self.name= 인스턴스변수, name = 로컬변수
 
+웹서버에 커리문을 날리면 그 명령문을 DB에 날림 브라우저에 인코딩함(HTML)
+커리문
+https://www.hollys.co.kr/store/korea/korStore2.do?pageNo=2&sido=&gugun=&store= 
+
+https://www.hollys.co.kr/store/korea/korStore2.do + ~~~~
+
+페이지에서 crtl u 
+HTML은 정적 코딩
+
+div = division 섹션 나누는
+
