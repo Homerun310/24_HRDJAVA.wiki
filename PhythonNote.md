@@ -121,7 +121,7 @@ def
 소비형 함수 => void show(int x){......} == 리턴값이 없는
 ex) print() 함수
 
-생성형 함수, 함수형 함수
+생성형 함수, 함수형 함수, display형
 
 python virtual machine
 
@@ -170,4 +170,15 @@ https://www.hollys.co.kr/store/korea/korStore2.do + ~~~~
 HTML은 정적 코딩
 
 div = division 섹션 나누는
+
+
+<list_reverseiterator object at 0x000002C1D7DCA1D0>
+iterator => 자료가 연속적이지 않음
+
+메소드는 원본을 수정함 / 전역함수는 원본을 수정하지 않음
+
+#함수포인터
+function_a = func; => 함수의 주소를 전달
+functino_a = func(); => 함수의 리턴값을 전달
+
 
