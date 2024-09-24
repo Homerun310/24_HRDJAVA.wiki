@@ -182,3 +182,5 @@ function_a = func; => 함수의 주소를 전달
 functino_a = func(); => 함수의 리턴값을 전달
 
 
+
+
