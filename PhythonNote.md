@@ -181,6 +181,6 @@ iterator => 자료가 연속적이지 않음
 function_a = func; => 함수의 주소를 전달
 functino_a = func(); => 함수의 리턴값을 전달
 
-
+is함수 => is ... ... ? => 의문문인 함수 => 리턴값은 true/false
 
 
